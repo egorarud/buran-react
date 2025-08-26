@@ -1,0 +1,11 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Фон всего квадрата -->
+  <rect width="300" height="300" fill="#e5e7eb"/>
+  
+  <!-- Центральный прямоугольник 3:4 -->
+  <rect x="37.5" y="0" width="225" height="300" fill="#9ca3af"/>
+  
+  <!-- Силуэт пользователя -->
+  <circle cx="150" cy="120" r="40" fill="#fff"/>
+  <path d="M150 160 A60 60 0 0 1 150 280 A60 60 0 0 1 150 160 Z" fill="#fff"/>
+</svg>

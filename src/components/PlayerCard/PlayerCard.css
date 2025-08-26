@@ -1,0 +1,184 @@
+.player-card {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.player-photo {
+  flex-shrink: 0;
+  margin: 0;
+  min-width: 80px;
+}
+
+.player-photo img {
+  border-radius: 8px;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+  max-width: 120px;
+}
+
+.player-photo figcaption {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.player-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.player-name {
+  margin: 0 0 15px 0;
+  font-size: 24px;
+  color: #2c3e50;
+  word-wrap: break-word;
+}
+
+.player-number {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #34495e;
+}
+
+.player-position {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #7f8c8d;
+}
+
+.player-stats {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.player-stats li {
+  padding: 5px 0;
+  border-bottom: 1px solid #ecf0f1;
+  color: #555;
+  word-wrap: break-word;
+}
+
+.player-stats li:last-child {
+  border-bottom: none;
+}
+
+.player-social {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.player-social a {
+  text-decoration: none;
+  color: #3498db;
+  padding: 8px 16px;
+  border: 1px solid #3498db;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.player-social a:hover {
+  background: #3498db;
+  color: white;
+}
+
+.abbr {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.flag {
+  font-weight: 600;
+  color: #e74c3c;
+}
+
+@media (max-width: 1024px) {
+  .player-photo img {
+    max-width: 100px;
+  }
+  
+  .player-name {
+    font-size: 20px;
+  }
+  
+  .player-number {
+    font-size: 16px;
+  }
+  
+  .player-position {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .player-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .player-photo {
+    align-self: center;
+  }
+  
+  .player-photo img {
+    max-width: 80px;
+  }
+  
+  .player-social {
+    justify-content: center;
+  }
+  
+  .player-name {
+    font-size: 18px;
+  }
+  
+  .player-number {
+    font-size: 15px;
+  }
+  
+  .player-position {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .player-photo img {
+    max-width: 60px;
+  }
+  
+  .player-name {
+    font-size: 16px;
+  }
+  
+  .player-number {
+    font-size: 14px;
+  }
+  
+  .player-position {
+    font-size: 12px;
+  }
+  
+  .player-social {
+    gap: 10px;
+  }
+  
+  .player-social a {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}

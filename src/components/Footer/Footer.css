@@ -1,0 +1,10 @@
+.footer {
+    background: var(--black);
+    padding: 20px;
+    height: 300px;
+}
+
+.footer-content {
+    max-width: 1440px;
+    margin: 0 auto;
+}

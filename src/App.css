@@ -1,0 +1,44 @@
+/* Стили для секций расписания и календаря */
+.schedule-placeholder,
+.calendar-placeholder {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: var(--black);
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+.schedule-placeholder h2,
+.calendar-placeholder h2 {
+  color: var(--gold);
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+}
+
+.schedule-placeholder p,
+.calendar-placeholder p {
+  color: var(--white);
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+/* Улучшенные стили для секций */
+section {
+  scroll-margin-top: 100px; /* Отступ для sticky header */
+}
+
+/* Анимация появления секций */
+section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
